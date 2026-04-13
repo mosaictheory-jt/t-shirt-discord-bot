@@ -5,7 +5,7 @@ description = "Discord bot for creating and fulfilling custom t-shirts"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "discord.py>=2.3.2",
+    "discord.py>=2.7.1",
     "langchain>=0.3.0",
     "langchain-core>=0.3.0",
     "langchain-google-genai>=2.0.0",
